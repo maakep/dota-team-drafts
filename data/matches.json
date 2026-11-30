@@ -1,8 +1,58 @@
 {
   "teamId": 9838881,
   "teamName": "De 4 clownerna och Poppe",
-  "updatedAt": "2026-11-23T18:20:43.496Z",
+  "updatedAt": "2026-11-30T19:25:34.100Z",
   "matches": [
+    {
+      "id": 9111080795,
+      "startTime": 1795978758,
+      "duration": 2559,
+      "opponent": "Banjopatrullen",
+      "opponentId": 10013982,
+      "league": "E-Sparven Season 6",
+      "radiant": false,
+      "won": false,
+      "heroes": [
+        102,
+        71,
+        120,
+        54,
+        64
+      ],
+      "opponents": [
+        86,
+        114,
+        20,
+        74,
+        49
+      ],
+      "complete": true
+    },
+    {
+      "id": 9111003540,
+      "startTime": 1795975335,
+      "duration": 1933,
+      "opponent": "Banjopatrullen",
+      "opponentId": 10013982,
+      "league": "E-Sparven Season 6",
+      "radiant": true,
+      "won": false,
+      "heroes": [
+        49,
+        137,
+        123,
+        114,
+        68
+      ],
+      "opponents": [
+        79,
+        30,
+        93,
+        54,
+        108
+      ],
+      "complete": true
+    },
     {
       "id": 9101719516,
       "startTime": 1795376068,
@@ -450,56 +500,6 @@
         79,
         51,
         29
-      ],
-      "complete": true
-    },
-    {
-      "id": 8833596862,
-      "startTime": 1780255352,
-      "duration": 3448,
-      "opponent": "Dansbanders",
-      "opponentId": 9254880,
-      "league": "E-Sparven Season 5",
-      "radiant": false,
-      "won": true,
-      "heroes": [
-        17,
-        63,
-        129,
-        87,
-        35
-      ],
-      "opponents": [
-        126,
-        22,
-        60,
-        110,
-        54
-      ],
-      "complete": true
-    },
-    {
-      "id": 8833500098,
-      "startTime": 1780250820,
-      "duration": 3182,
-      "opponent": "Dansbanders",
-      "opponentId": 9254880,
-      "league": "E-Sparven Season 5",
-      "radiant": false,
-      "won": true,
-      "heroes": [
-        35,
-        36,
-        129,
-        106,
-        87
-      ],
-      "opponents": [
-        128,
-        11,
-        26,
-        69,
-        136
       ],
       "complete": true
     }
